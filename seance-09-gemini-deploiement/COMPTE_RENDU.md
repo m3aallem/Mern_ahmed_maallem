@@ -1,7 +1,7 @@
 ---
 title: "Compte-rendu — Séance 9 : IA Générative (Gemini) & Déploiement Cloud"
 subtitle: "Cours MERN Stack — Dr. Abdelweheb GUEDDES — École Polytechnique de Sousse — 2026-2027"
-author: "Nom Prénom — Groupe : ........"
+author: "Ahmed Maallem — Groupe : 5ème DS G1"
 ---
 
 # Objectif de la séance

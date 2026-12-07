@@ -1,7 +1,7 @@
 # MERN Stack — Comptes-rendus des TP (Séances 1 à 9)
 
 Cours **MERN Stack**, Dr. Abdelweheb GUEDDES, École Polytechnique de Sousse, 2026-2027.
-Étudiant(e) : *Nom Prénom, Groupe ........*
+Étudiant(e) : **Ahmed Maallem — 5ème DS G1**
 
 Chaque dossier contient le **code complet et testé** de la séance, son **compte-rendu** (`COMPTE_RENDU.md`), les **tests HTTP** (`TESTS_HTTP.md`, équivalents des requêtes Postman) et les **captures d'écran** des applications React. La version PDF de chaque compte-rendu (avec les annexes : tests, captures, code) se trouve dans [`pdf/`](pdf/).
 
@@ -17,7 +17,10 @@ Chaque dossier contient le **code complet et testé** de la séance, son **compt
 | S8 | Authentification full-stack : authSlice, intercepteurs, ProtectedRoute | [seance-08-auth-redux](seance-08-auth-redux) | [CR](seance-08-auth-redux/COMPTE_RENDU.md) | [PDF](pdf/seance-08-auth-redux.pdf) |
 | S9 | IA Gemini (proxy BFF) & déploiement Atlas / Render / Vercel | [seance-09-gemini-deploiement](seance-09-gemini-deploiement) | [CR](seance-09-gemini-deploiement/COMPTE_RENDU.md) | [PDF](pdf/seance-09-gemini-deploiement.pdf) |
 
-**Révision pour le test technique :** [REVISION.md](REVISION.md) ([PDF](pdf/REVISION_Test_Technique_MERN.pdf)). Le document contient un guide par séance, l'aide-mémoire des codes HTTP, les pièges classiques et un quiz corrigé (22 QCM + 10 exercices de code).
+**Révision pour le test technique :**
+
+* [REVISION.md](REVISION.md) ([PDF](pdf/REVISION_Guide_Debutant_MERN.pdf)) : guide **débutant** qui reprend tout depuis zéro (architecture, contrôleurs, routes, services, Axios, hooks, Redux, authentification), avec un quiz progressif corrigé.
+* [REVISION_RAPIDE.md](REVISION_RAPIDE.md) ([PDF](pdf/REVISION_Aide_Memoire_Rapide.pdf)) : aide-mémoire détaillé par séance, avec les pièges et un quiz de 22 QCM et 10 exercices de code.
 
 ## Lancer une séance
 

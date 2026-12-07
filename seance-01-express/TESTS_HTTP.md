@@ -156,7 +156,7 @@ GET http://localhost:3000/about
 ```json
 {
     "application": "API du blog",
-    "auteur": "Nom Prénom",
+    "auteur": "Ahmed Maallem",
     "institution": "École Polytechnique de Sousse",
     "version": "1.0.0"
 }

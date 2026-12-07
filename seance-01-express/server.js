@@ -69,7 +69,7 @@ app.post('/api/articles', (req, res) => {
 app.get('/about', (req, res) => {
   res.json({
     application: 'API du blog',
-    auteur: 'Nom Prénom', // <-- mettez votre nom
+    auteur: 'Ahmed Maallem',
     institution: 'École Polytechnique de Sousse',
     version: '1.0.0'
   });

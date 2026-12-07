@@ -74,11 +74,15 @@ def build(folder):
 if __name__ == '__main__':
     folders = sys.argv[1:] or sorted(x for x in os.listdir(ROOT) if x.startswith('seance-') and os.path.exists(os.path.join(ROOT, x, 'COMPTE_RENDU.md')))
     jobs = [build(f) for f in folders]
-    if os.path.exists(os.path.join(ROOT, 'REVISION.md')):
-        html = os.path.join(TMP, 'REVISION.html')
+    # Documents de révision : (fichier source, PDF produit)
+    for src, out in [('REVISION.md', 'REVISION_Guide_Debutant_MERN.pdf'),
+                     ('REVISION_RAPIDE.md', 'REVISION_Aide_Memoire_Rapide.pdf')]:
+        if not os.path.exists(os.path.join(ROOT, src)):
+            continue
+        html = os.path.join(TMP, src.replace('.md', '.html'))
         css = os.path.join(TMP, 'style.css')
-        subprocess.run(['pandoc', os.path.join(ROOT, 'REVISION.md'), '-s', '--embed-resources', '--css', css,
+        subprocess.run(['pandoc', os.path.join(ROOT, src), '-s', '--embed-resources', '--css', css,
                         '--highlight-style=zenburn', '--toc', '--toc-depth=2', '-o', html, '--metadata', 'lang=fr'], check=True)
-        jobs.append((html, os.path.join(OUT, 'REVISION_Test_Technique_MERN.pdf')))
+        jobs.append((html, os.path.join(OUT, out)))
     json.dump(jobs, open(os.path.join(TMP, 'jobs.json'), 'w'))
     subprocess.run(['node', os.path.join(ROOT, 'scripts', 'html2pdf.js'), os.path.join(TMP, 'jobs.json')], check=True)
