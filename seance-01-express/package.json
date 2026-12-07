@@ -1,0 +1,15 @@
+{
+  "name": "mon-api-blog",
+  "version": "1.0.0",
+  "description": "Séance 1 - Mon premier serveur Express : l'API d'un blog",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "exos": "node exercices_js.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

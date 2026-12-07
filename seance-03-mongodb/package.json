@@ -1,0 +1,16 @@
+{
+  "name": "mon-api-blog-mongodb",
+  "version": "3.0.0",
+  "description": "Séance 3 - Persistance MongoDB Atlas avec Mongoose, async/await et populate()",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0"
+  }
+}

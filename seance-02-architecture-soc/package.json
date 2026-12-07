@@ -1,0 +1,14 @@
+{
+  "name": "mon-api-blog-soc",
+  "version": "2.0.0",
+  "description": "Séance 2 - Architecture modulaire SoC (routes/ + controllers/) et CRUD complet",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
